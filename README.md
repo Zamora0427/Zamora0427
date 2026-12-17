@@ -1,21 +1,31 @@
-![Technically Tony](assets/banner.png)
+![Technically Tony • Building smarter marketing systems](assets/brand/banners/profile.png)
 
-# Anthony Zamora
+# Anthony Zamora · Marketing Technology Architect
 
-**Senior Manager, Marketing Technology · Founder of [Zamora Marketing](https://zamoramarketing.com)**
-
-I build systems that help teams answer three questions. Where did this lead come from? Who followed up? Which campaigns turned into revenue?
+I’m a Senior Manager in Marketing Technology and the founder of Zamora Marketing in New Braunfels, Texas. I build CRM integrations, automation and AI tools to answer three questions. Where did this lead come from? Who followed up? Which campaigns turned into revenue?
 
 ## What I build
 
-- **CRM integrations** that route leads, preserve existing record owners and prevent duplicate contacts across GoHighLevel, HubSpot, Salesforce and Zoho CRM.
-- **Attribution dashboards** that connect ad clicks and form submissions to appointments, opportunities and closed deals.
-- **Automation and AI tools** that flag missed follow-ups and help teams decide which records need attention.
+- **Lead routing** that preserves record ownership and prevents duplicate contacts.
+- **Attribution dashboards** connecting ad clicks and form submissions to appointments and closed deals.
+- **AI-assisted workflows** that surface missed follow-ups for human review.
 
-## Developer resources
+## Featured developer resource
 
-[Technically Tony project starter](https://github.com/Zamora0427/Zamora0427/tree/main/starter) · A reusable repository layout with a working lead attribution example, tests and contribution templates.
+**[Technically Tony starter](https://github.com/Zamora0427/technically-tony-starter)** · Working template with an offline UTM demo, automated tests and a setup script. [Read the example](https://github.com/Zamora0427/technically-tony-starter/blob/main/src/attribution.mjs) or [start a repository](https://github.com/Zamora0427/technically-tony-starter/generate).
+
+I’m currently exploring privacy-conscious website audits and read-only CRM health checks.
+
+## Tools I work with
+
+| Area | Technologies |
+| --- | --- |
+| CRM and automation | GoHighLevel, HubSpot, Salesforce, Zoho CRM, ActiveCampaign, Zapier, Make |
+| Development | JavaScript, React, Node.js, REST APIs, OAuth, webhooks, Cloudflare Workers |
+| AI and analytics | OpenAI, Claude, Gemini, Google Analytics, Tag Manager, Search Console |
 
 ## Work with me
 
-If leads disappear between your website and your sales pipeline, [connect with Zamora Marketing](https://zamoramarketing.com/?utm_source=github&utm_medium=referral&utm_campaign=technically_tony).
+If leads disappear between your website and sales pipeline, [talk to Zamora Marketing about your workflow](https://zamoramarketing.com/?utm_source=github&utm_medium=referral&utm_campaign=technically_tony&utm_content=profile).
+
+[Brand resources](brand/BRAND-GUIDELINES.md)
